@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-11-28",
  "fecha_texto": "Sábado 28 de noviembre de 2026",
- "actualizado": "2026-11-28 13:53 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-11-28 15:00 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 1002 partidos de 84 ligas de todo el mundo. Hoy hay 10 ganadores de 80 % o más (90 %+: 2; 85 %+: 5), en: Bolivia, Champions de África, Copa Davis, Copa de Escocia, Eliteserien, LaLiga, Ligue 1, NBA. El más alto es Carlos Alcaraz con 95.5 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 7 de 10: coincide en 80 % o más en 0 (✅).",
  "picks": [
   {
@@ -330,7 +330,9 @@
    "inicio": "2026-11-28T15:00:00-04:00",
    "espn": "",
    "nuestra": 35.1,
-   "nuestra_txt": "8 y 8 partidos"
+   "nuestra_txt": "8 y 8 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "⚽",
@@ -347,7 +349,7 @@
    "nuestra": 74.5,
    "nuestra_txt": "22 y 14 partidos",
    "r": "vivo",
-   "marcador": "En juego · 6' 0-0"
+   "marcador": "En juego · 58' 2-0"
   }
  ],
  "historial": [
@@ -1669,20 +1671,20 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-11-28 13:53",
+  "actualizado": "2026-11-28 15:00",
   "base": 100.0,
-  "revisados": 60,
+  "revisados": 47,
   "oportunidades": [
    {
     "deporte": "⚽",
     "liga": "MLS",
     "partido": "Philadelphia Flyers vs New York Islanders",
     "hora": "5:30 pm",
-    "suma": 91.49,
-    "invertido": 181.2,
+    "suma": 90.49,
+    "invertido": 179.22,
     "cobro": 198.04,
-    "ganancia": 16.84,
-    "pct": 9.29,
+    "ganancia": 18.82,
+    "pct": 10.5,
     "patas": [
      {
       "casa": "DraftKings",
@@ -1694,8 +1696,8 @@
      {
       "casa": "Polymarket",
       "apuesta": "Philadelphia Union NO gana",
-      "cuota": 2.439,
-      "monto": 81.2,
+      "cuota": 2.5,
+      "monto": 79.22,
       "cobra": 198.04
      }
     ],
@@ -1705,6 +1707,35 @@
    }
   ],
   "cercanas": [
+   {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Chicago Bulls vs Indiana Pacers",
+    "hora": "9:00 pm",
+    "suma": 100.75,
+    "invertido": 198.52,
+    "cobro": 197.05,
+    "ganancia": -1.47,
+    "pct": -0.74,
+    "patas": [
+     {
+      "casa": "Kalshi",
+      "apuesta": "Gana Chicago Bulls",
+      "cuota": 1.97,
+      "monto": 100.0,
+      "cobra": 197.05
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Pacers",
+      "cuota": 2.0,
+      "monto": 98.52,
+      "cobra": 197.05
+     }
+    ],
+    "empate": false,
+    "pm": "nba-ind-chi-2026-11-28"
+   },
    {
     "deporte": "🏀",
     "liga": "NBA",
@@ -1764,6 +1795,35 @@
     "pm": "mex-ame-mon1-2026-11-28"
    },
    {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Houston Rockets vs Philadelphia 76ers",
+    "hora": "9:30 pm",
+    "suma": 101.08,
+    "invertido": 123.27,
+    "cobro": 121.95,
+    "ganancia": -1.32,
+    "pct": -1.07,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Rockets",
+      "cuota": 1.22,
+      "monto": 100.0,
+      "cobra": 121.95
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Philadelphia 76ers",
+      "cuota": 5.24,
+      "monto": 23.27,
+      "cobra": 121.95
+     }
+    ],
+    "empate": false,
+    "pm": "nba-phi-hou-2026-11-28"
+   },
+   {
     "deporte": "🏒",
     "liga": "NHL",
     "partido": "Philadelphia Flyers vs New York Islanders",
@@ -1791,68 +1851,10 @@
     ],
     "empate": false,
     "pm": "nhl-nyi-phi-2026-11-28"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "Seattle Kraken vs Edmonton Oilers",
-    "hora": "11:00 pm",
-    "suma": 101.32,
-    "invertido": 168.87,
-    "cobro": 166.67,
-    "ganancia": -2.2,
-    "pct": -1.3,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Oilers",
-      "cuota": 1.667,
-      "monto": 100.0,
-      "cobra": 166.67
-     },
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Seattle Kraken",
-      "cuota": 2.42,
-      "monto": 68.87,
-      "cobra": 166.67
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-edm-sea-2026-11-28"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "Colorado Avalanche vs San Jose Sharks",
-    "hora": "10:00 pm",
-    "suma": 101.33,
-    "invertido": 149.02,
-    "cobro": 147.06,
-    "ganancia": -1.96,
-    "pct": -1.32,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Avalanche",
-      "cuota": 1.471,
-      "monto": 100.0,
-      "cobra": 147.06
-     },
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana San Jose Sharks",
-      "cuota": 3.0,
-      "monto": 49.02,
-      "cobra": 147.06
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-sj-col-2026-11-28"
    }
   ]
  },
- "aviso": "🔄 Actualización 1:53 pm\n✔ Gana FK Bodø/Glimt · Final 6-0\n✔ Gana Raith Rovers FC · Final 0-3\n✔ Gana Ross County FC · Final 3-1\n⏳ Gana PSV Eindhoven (en juego)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 4 de 4 acertados."
+ "aviso": "🔄 Actualización 3:00 pm\n⏳ Gana Rs Berkane (en juego)\nHoy van 4 de 4 acertados."
 }</script>
 
 <script>
