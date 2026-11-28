@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-11-28",
  "fecha_texto": "Sábado 28 de noviembre de 2026",
- "actualizado": "2026-11-28 16:56 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-11-28 17:54 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 1002 partidos de 84 ligas de todo el mundo. Hoy hay 10 ganadores de 80 % o más (90 %+: 2; 85 %+: 5), en: Bolivia, Champions de África, Copa Davis, Copa de Escocia, Eliteserien, LaLiga, Ligue 1, NBA. El más alto es Carlos Alcaraz con 95.5 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 7 de 10: coincide en 80 % o más en 0 (✅).",
  "picks": [
   {
@@ -272,7 +272,7 @@
    "nuestra": 75.4,
    "nuestra_txt": "20 y 14 partidos",
    "r": "vivo",
-   "marcador": "En juego · HT 0-1"
+   "marcador": "En juego · 90'+5' 1-2"
   },
   {
    "deporte": "🏀",
@@ -303,8 +303,8 @@
    "espn": "soccer/fra.1|401876387|Paris Saint-Germain|Lorient",
    "nuestra": 68.1,
    "nuestra_txt": "20 y 11 partidos",
-   "r": "vivo",
-   "marcador": "En juego · 53' 1-0"
+   "r": "ok",
+   "marcador": "Final 2-0"
   },
   {
    "deporte": "🏀",
@@ -335,8 +335,8 @@
    "espn": "",
    "nuestra": 35.1,
    "nuestra_txt": "8 y 8 partidos",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ok",
+   "marcador": "Final (resultado según Polymarket)"
   },
   {
    "deporte": "⚽",
@@ -1675,40 +1675,10 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-11-28 16:56",
+  "actualizado": "2026-11-28 17:54",
   "base": 100.0,
-  "revisados": 33,
+  "revisados": 28,
   "oportunidades": [
-   {
-    "deporte": "⚽",
-    "liga": "MLS",
-    "partido": "Philadelphia Flyers vs New York Islanders",
-    "hora": "5:30 pm",
-    "suma": 91.49,
-    "invertido": 181.2,
-    "cobro": 198.04,
-    "ganancia": 16.84,
-    "pct": 9.29,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Philadelphia Flyers",
-      "cuota": 1.98,
-      "monto": 100.0,
-      "cobra": 198.04
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Philadelphia Union NO gana",
-      "cuota": 2.439,
-      "monto": 81.2,
-      "cobra": 198.04
-     }
-    ],
-    "empate": true,
-    "pm": "mls-phi-ner-2026-11-28",
-    "aviso": "Demasiado bueno: casi seguro es una cuota vieja o un error. Verifica las dos cuotas antes de apostar."
-   },
    {
     "deporte": "🏀",
     "liga": "NBA",
@@ -1770,6 +1740,35 @@
     "pm": "nba-ind-chi-2026-11-28"
    },
    {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "Colorado Avalanche vs San Jose Sharks",
+    "hora": "10:00 pm",
+    "suma": 100.9,
+    "invertido": 150.59,
+    "cobro": 149.25,
+    "ganancia": -1.34,
+    "pct": -0.89,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Avalanche",
+      "cuota": 1.493,
+      "monto": 100.0,
+      "cobra": 149.25
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana San Jose Sharks",
+      "cuota": 2.95,
+      "monto": 50.59,
+      "cobra": 149.25
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-sj-col-2026-11-28"
+   },
+   {
     "deporte": "🏀",
     "liga": "NBA",
     "partido": "Houston Rockets vs Philadelphia 76ers",
@@ -1797,35 +1796,6 @@
     ],
     "empate": false,
     "pm": "nba-phi-hou-2026-11-28"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "St. Louis Blues vs Washington Capitals",
-    "hora": "8:00 pm",
-    "suma": 101.13,
-    "invertido": 186.83,
-    "cobro": 184.75,
-    "ganancia": -2.08,
-    "pct": -1.11,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Washington Capitals",
-      "cuota": 1.847,
-      "monto": 100.0,
-      "cobra": 184.75
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Blues",
-      "cuota": 2.128,
-      "monto": 86.83,
-      "cobra": 184.75
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-wsh-stl-2026-11-28"
    },
    {
     "deporte": "🏒",
@@ -1887,7 +1857,7 @@
    }
   ]
  },
- "aviso": "🔄 Actualización 4:56 pm\n⏳ Gana Real Madrid (en juego)\nHoy van 5 de 5 acertados."
+ "aviso": "🔄 Actualización 5:54 pm\n✔ Gana Paris Saint-Germain · Final 2-0\n✔ Gana Rs Berkane · Final (resultado según Polymarket)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 7 de 7 acertados."
 }</script>
 
 <script>
