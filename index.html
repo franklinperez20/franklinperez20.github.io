@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-11-30",
  "fecha_texto": "Lunes 30 de noviembre de 2026",
- "actualizado": "2026-11-30 14:13 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-11-30 16:10 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 841 partidos de 83 ligas de todo el mundo. Hoy hay 11 ganadores de 80 % o más (90 %+: 5; 85 %+: 8), en: ATP, Eliminatorias FIBA, KHL, Liga Portugal, NBA. El más alto es USA con 96.0 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 2 de 11: coincide en 80 % o más en 1 (✅): San Antonio Spurs.",
  "picks": [
   {
@@ -202,7 +202,9 @@
    "inicio": "2026-11-30T15:30:00-04:00",
    "espn": "",
    "nuestra": null,
-   "nuestra_txt": "pocos partidos (5 y 5)"
+   "nuestra_txt": "pocos partidos (5 y 5)",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "🏀",
@@ -281,7 +283,9 @@
    "inicio": "2026-11-30T15:00:00-04:00",
    "espn": "",
    "nuestra": null,
-   "nuestra_txt": "pocos partidos (5 y 5)"
+   "nuestra_txt": "pocos partidos (5 y 5)",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "🏀",
@@ -344,8 +348,8 @@
    "espn": "",
    "nuestra": null,
    "nuestra_txt": "partido no encontrado en LiveScore",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ko",
+   "marcador": "Final (resultado según Polymarket)"
   }
  ],
  "historial": [
@@ -1842,11 +1846,69 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-11-30 14:13",
+  "actualizado": "2026-11-30 16:10",
   "base": 100.0,
-  "revisados": 27,
+  "revisados": 20,
   "oportunidades": [],
   "cercanas": [
+   {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Milwaukee Bucks vs San Antonio Spurs",
+    "hora": "9:00 pm",
+    "suma": 100.88,
+    "invertido": 129.53,
+    "cobro": 128.41,
+    "ganancia": -1.12,
+    "pct": -0.86,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana San Antonio Spurs",
+      "cuota": 1.284,
+      "monto": 100.0,
+      "cobra": 128.41
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Bucks",
+      "cuota": 4.348,
+      "monto": 29.53,
+      "cobra": 128.41
+     }
+    ],
+    "empate": false,
+    "pm": "nba-sas-mil-2026-11-30"
+   },
+   {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Dallas Mavericks vs Boston Celtics",
+    "hora": "9:00 pm",
+    "suma": 100.95,
+    "invertido": 183.71,
+    "cobro": 181.97,
+    "ganancia": -1.74,
+    "pct": -0.95,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Boston Celtics",
+      "cuota": 1.82,
+      "monto": 100.0,
+      "cobra": 181.97
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Mavericks",
+      "cuota": 2.174,
+      "monto": 83.71,
+      "cobra": 181.97
+     }
+    ],
+    "empate": false,
+    "pm": "nba-bos-dal-2026-11-30"
+   },
    {
     "deporte": "🏒",
     "liga": "NHL",
@@ -1877,124 +1939,66 @@
     "pm": "nhl-chi-wpg-2026-11-30"
    },
    {
-    "deporte": "🏀",
-    "liga": "NBA",
-    "partido": "Houston Rockets vs Los Angeles Lakers",
-    "hora": "8:30 pm",
-    "suma": 101.22,
-    "invertido": 148.86,
-    "cobro": 147.06,
-    "ganancia": -1.8,
-    "pct": -1.21,
+    "deporte": "🏈",
+    "liga": "NFL",
+    "partido": "Tampa Bay Buccaneers vs Carolina Panthers",
+    "hora": "9:15 pm",
+    "suma": 101.63,
+    "invertido": 161.32,
+    "cobro": 158.73,
+    "ganancia": -2.59,
+    "pct": -1.61,
     "patas": [
      {
       "casa": "Polymarket",
-      "apuesta": "Gana Rockets",
-      "cuota": 1.471,
+      "apuesta": "Gana Buccaneers",
+      "cuota": 1.587,
       "monto": 100.0,
-      "cobra": 147.06
+      "cobra": 158.73
      },
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana Los Angeles Lakers",
-      "cuota": 3.01,
-      "monto": 48.86,
-      "cobra": 147.06
+      "casa": "Kalshi",
+      "apuesta": "Gana Carolina Panthers",
+      "cuota": 2.589,
+      "monto": 61.32,
+      "cobra": 158.73
      }
     ],
     "empate": false,
-    "pm": "nba-lal-hou-2026-11-30"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "Utah Mammoth vs Montreal Canadiens",
-    "hora": "10:30 pm",
-    "suma": 101.38,
-    "invertido": 193.55,
-    "cobro": 190.91,
-    "ganancia": -2.64,
-    "pct": -1.36,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Montreal Canadiens",
-      "cuota": 1.909,
-      "monto": 100.0,
-      "cobra": 190.91
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Utah",
-      "cuota": 2.041,
-      "monto": 93.55,
-      "cobra": 190.91
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-mon-utah-2026-11-30"
+    "pm": "nfl-car-tb-2026-12-01"
    },
    {
     "deporte": "🏀",
     "liga": "NBA",
-    "partido": "Milwaukee Bucks vs San Antonio Spurs",
-    "hora": "9:00 pm",
-    "suma": 101.56,
-    "invertido": 119.48,
-    "cobro": 117.65,
-    "ganancia": -1.83,
-    "pct": -1.53,
+    "partido": "Sacramento Kings vs New Orleans Pelicans",
+    "hora": "11:00 pm",
+    "suma": 101.68,
+    "invertido": 173.28,
+    "cobro": 170.42,
+    "ganancia": -2.86,
+    "pct": -1.65,
     "patas": [
      {
-      "casa": "Polymarket",
-      "apuesta": "Gana Spurs",
-      "cuota": 1.176,
+      "casa": "DraftKings",
+      "apuesta": "Gana New Orleans Pelicans",
+      "cuota": 1.704,
       "monto": 100.0,
-      "cobra": 117.65
+      "cobra": 170.42
      },
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana Milwaukee Bucks",
-      "cuota": 6.04,
-      "monto": 19.48,
-      "cobra": 117.65
+      "casa": "Polymarket",
+      "apuesta": "Gana Kings",
+      "cuota": 2.326,
+      "monto": 73.28,
+      "cobra": 170.42
      }
     ],
     "empate": false,
-    "pm": "nba-sas-mil-2026-11-30"
-   },
-   {
-    "deporte": "⚽",
-    "liga": "LaLiga",
-    "partido": "Espanyol vs Getafe",
-    "hora": "4:00 pm",
-    "suma": 101.62,
-    "invertido": 213.4,
-    "cobro": 210.0,
-    "ganancia": -3.4,
-    "pct": -1.59,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Espanyol",
-      "cuota": 2.1,
-      "monto": 100.0,
-      "cobra": 210.0
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "RCD Espanyol de Barcelona NO gana",
-      "cuota": 1.852,
-      "monto": 113.4,
-      "cobra": 210.0
-     }
-    ],
-    "empate": true,
-    "pm": "lal-esp-get-2026-11-30"
+    "pm": "nba-nop-sac-2026-11-30"
    }
   ]
  },
- "aviso": "🔄 Actualización 2:13 pm\n✔ Gana Adhithya Ganesan · Final 6-7, 6-4, 6-2\n⏳ Gana Tomas Farjat (en juego)\n⏳ Gana CSKA Moscow (en juego)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 1 de 1 acertados."
+ "aviso": "🔄 Actualización 4:10 pm\n⏳ Gana France (en juego)\n⏳ Gana Croatia (en juego)\n✘ Gana CSKA Moscow · Final (resultado según Polymarket)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 1 de 2 acertados."
 }</script>
 
 <script>
