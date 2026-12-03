@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-12-03",
  "fecha_texto": "Jueves 3 de diciembre de 2026",
- "actualizado": "2026-12-03 17:15 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-12-03 19:55 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 958 partidos de 86 ligas de todo el mundo. Hoy hay 3 ganadores de 80 % o más (90 %+: 0; 85 %+: 1), en: Liga Saudí, NBB Brasil. El más alto es Minas Tenis Clube MG con 87.0 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 4 de 5: coincide en 80 % o más en 1 (✅): Minas Tenis Clube MG.",
  "picks": [
   {
@@ -187,7 +187,9 @@
    "inicio": "2026-12-03T18:30:00-04:00",
    "espn": "",
    "nuestra": 93.8,
-   "nuestra_txt": "10 y 10 partidos"
+   "nuestra_txt": "10 y 10 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "⚽",
@@ -219,7 +221,9 @@
    "inicio": "2026-12-03T18:30:00-04:00",
    "espn": "",
    "nuestra": 76.9,
-   "nuestra_txt": "9 y 8 partidos"
+   "nuestra_txt": "9 y 8 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "🏒",
@@ -235,8 +239,8 @@
    "espn": "",
    "nuestra": 72.4,
    "nuestra_txt": "26 y 32 partidos",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ko",
+   "marcador": "Final"
   },
   {
    "deporte": "🏀",
@@ -1937,11 +1941,70 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-12-03 17:15",
+  "actualizado": "2026-12-03 19:55",
   "base": 100.0,
-  "revisados": 22,
-  "oportunidades": [],
+  "revisados": 19,
+  "oportunidades": [
+   {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "New York Rangers vs San Jose Sharks",
+    "hora": "8:00 pm",
+    "suma": 99.82,
+    "invertido": 169.18,
+    "cobro": 169.49,
+    "ganancia": 0.31,
+    "pct": 0.18,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Rangers",
+      "cuota": 1.695,
+      "monto": 100.0,
+      "cobra": 169.49
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana San Jose Sharks",
+      "cuota": 2.45,
+      "monto": 69.18,
+      "cobra": 169.49
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-sj-nyr-2026-12-03"
+   }
+  ],
   "cercanas": [
+   {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "Ottawa Senators vs New Jersey Devils",
+    "hora": "8:00 pm",
+    "suma": 100.68,
+    "invertido": 171.58,
+    "cobro": 170.42,
+    "ganancia": -1.16,
+    "pct": -0.68,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Ottawa Senators",
+      "cuota": 1.704,
+      "monto": 100.0,
+      "cobra": 170.42
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Devils",
+      "cuota": 2.381,
+      "monto": 71.58,
+      "cobra": 170.42
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-nj-ott-2026-12-03"
+   },
    {
     "deporte": "🏒",
     "liga": "NHL",
@@ -1972,62 +2035,62 @@
     "pm": "nhl-buf-cal-2026-12-03"
    },
    {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "New York Rangers vs San Jose Sharks",
-    "hora": "8:00 pm",
-    "suma": 100.82,
-    "invertido": 168.03,
-    "cobro": 166.67,
-    "ganancia": -1.36,
-    "pct": -0.81,
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Miami Heat vs Washington Wizards",
+    "hora": "8:30 pm",
+    "suma": 101.16,
+    "invertido": 128.05,
+    "cobro": 126.58,
+    "ganancia": -1.47,
+    "pct": -1.15,
     "patas": [
      {
       "casa": "Polymarket",
-      "apuesta": "Gana Rangers",
-      "cuota": 1.667,
+      "apuesta": "Gana Heat",
+      "cuota": 1.266,
       "monto": 100.0,
-      "cobra": 166.67
+      "cobra": 126.58
      },
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana San Jose Sharks",
-      "cuota": 2.45,
-      "monto": 68.03,
-      "cobra": 166.67
+      "casa": "Kalshi",
+      "apuesta": "Gana Washington Wizards",
+      "cuota": 4.512,
+      "monto": 28.05,
+      "cobra": 126.58
      }
     ],
     "empate": false,
-    "pm": "nhl-sj-nyr-2026-12-03"
+    "pm": "nba-was-mia-2026-12-03"
    },
    {
-    "deporte": "⚽",
-    "liga": "Liga MX",
-    "partido": "Monterrey vs Guadalajara",
-    "hora": "11:00 pm",
-    "suma": 101.46,
-    "invertido": 263.8,
-    "cobro": 260.0,
-    "ganancia": -3.8,
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "Detroit Red Wings vs Colorado Avalanche",
+    "hora": "8:00 pm",
+    "suma": 101.45,
+    "invertido": 181.17,
+    "cobro": 178.57,
+    "ganancia": -2.6,
     "pct": -1.44,
     "patas": [
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana Guadalajara",
-      "cuota": 2.6,
+      "casa": "Polymarket",
+      "apuesta": "Gana Avalanche",
+      "cuota": 1.786,
       "monto": 100.0,
-      "cobra": 260.0
+      "cobra": 178.57
      },
      {
-      "casa": "Polymarket",
-      "apuesta": "CD Guadalajara NO gana",
-      "cuota": 1.587,
-      "monto": 163.8,
-      "cobra": 260.0
+      "casa": "DraftKings",
+      "apuesta": "Gana Detroit Red Wings",
+      "cuota": 2.2,
+      "monto": 81.17,
+      "cobra": 178.57
      }
     ],
-    "empate": true,
-    "pm": "mex-mon1-gua-2026-12-03"
+    "empate": false,
+    "pm": "nhl-col-det-2026-12-03"
    },
    {
     "deporte": "🏒",
@@ -2057,39 +2120,10 @@
     ],
     "empate": false,
     "pm": "nhl-dal-sea-2026-12-03"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "Los Angeles Kings vs Minnesota Wild",
-    "hora": "11:00 pm",
-    "suma": 101.48,
-    "invertido": 174.96,
-    "cobro": 172.41,
-    "ganancia": -2.55,
-    "pct": -1.46,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Wild",
-      "cuota": 1.724,
-      "monto": 100.0,
-      "cobra": 172.41
-     },
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Los Angeles Kings",
-      "cuota": 2.3,
-      "monto": 74.96,
-      "cobra": 172.41
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-min-lak-2026-12-03"
    }
   ]
  },
- "aviso": "🔄 Actualización 5:15 pm\n✔ Gana Al Hilal Saudi Club · Final 3-0\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 1 de 1 acertados."
+ "aviso": "🔄 Actualización 7:55 pm\n⏳ Gana Minas Tenis Clube MG (en juego)\n⏳ Gana CA Paulistano SP (en juego)\n✘ Gana Zug · Final\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 1 de 2 acertados."
 }</script>
 
 <script>
