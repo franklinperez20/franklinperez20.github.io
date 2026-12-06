@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-12-06",
  "fecha_texto": "Domingo 6 de diciembre de 2026",
- "actualizado": "2026-12-06 12:57 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-12-06 13:54 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 1000 partidos de 91 ligas de todo el mundo. Hoy hay 15 ganadores de 80 % o más (90 %+: 8; 85 %+: 11), en: ATP, BBL Alemania, Bolivia, CBA China, Croacia, LKL Lituania, Lega Basket, Liga ACB, Liga Francesa, Liga Nacional (ARG), NBA, NFL. El más alto es Lorenzo Gagliardo con 96.6 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 11 de 15: coincide en 80 % o más en 5 (✅): Real Madrid, Club Always Ready, Olimpia Milano, Quimsa, Denver Nuggets.",
  "picks": [
   {
@@ -314,8 +314,8 @@
    "espn": "",
    "nuestra": 78.6,
    "nuestra_txt": "26 y 15 partidos",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ok",
+   "marcador": "Final (resultado según Polymarket)"
   },
   {
    "deporte": "🏀",
@@ -330,7 +330,9 @@
    "inicio": "2026-12-06T13:00:00-04:00",
    "espn": "",
    "nuestra": 67.3,
-   "nuestra_txt": "26 y 15 partidos"
+   "nuestra_txt": "26 y 15 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "🏀",
@@ -407,7 +409,9 @@
    "inicio": "2026-12-06T13:00:00-04:00",
    "espn": "",
    "nuestra": 61.5,
-   "nuestra_txt": "26 y 15 partidos"
+   "nuestra_txt": "26 y 15 partidos",
+   "r": "vivo",
+   "marcador": "En juego 3-0"
   },
   {
    "deporte": "🎾",
@@ -450,6 +454,21 @@
    "pm": "atp-argolo-lima-2026-12-06",
    "pm_eq": "Enzo Camargo Lima",
    "inicio": "2026-12-06T14:10:00-04:00",
+   "espn": "",
+   "nuestra": null,
+   "nuestra_txt": "en tenis nuestro modelo aún no es confiable"
+  },
+  {
+   "deporte": "🎾",
+   "liga": "ATP",
+   "partido": "Rio de Janeiro: Fermin Tenti vs Tsz Fu Wong",
+   "hora": "3:20 pm",
+   "apuesta": "Gana Fermin Tenti",
+   "prob": 83.5,
+   "nota": "Polymarket 83.5 %",
+   "pm": "atp-tenti-won-2026-12-06",
+   "pm_eq": "Fermin Tenti",
+   "inicio": "2026-12-06T15:20:00-04:00",
    "espn": "",
    "nuevo": true,
    "nuestra": null,
@@ -2342,9 +2361,9 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-12-06 12:57",
+  "actualizado": "2026-12-06 13:54",
   "base": 100.0,
-  "revisados": 81,
+  "revisados": 66,
   "oportunidades": [],
   "cercanas": [
    {
@@ -2377,33 +2396,91 @@
     "pm": "nfl-mia-den-2026-12-06"
    },
    {
-    "deporte": "🏀",
-    "liga": "NBA",
-    "partido": "Oklahoma City Thunder vs Los Angeles Lakers",
-    "hora": "8:00 pm",
-    "suma": 101.26,
-    "invertido": 194.73,
-    "cobro": 192.31,
-    "ganancia": -2.42,
-    "pct": -1.24,
+    "deporte": "🏈",
+    "liga": "NFL",
+    "partido": "Minnesota Vikings vs Carolina Panthers",
+    "hora": "5:25 pm",
+    "suma": 101.09,
+    "invertido": 138.48,
+    "cobro": 136.99,
+    "ganancia": -1.49,
+    "pct": -1.08,
     "patas": [
      {
       "casa": "Polymarket",
-      "apuesta": "Gana Thunder",
-      "cuota": 1.923,
+      "apuesta": "Gana Vikings",
+      "cuota": 1.37,
       "monto": 100.0,
-      "cobra": 192.31
+      "cobra": 136.99
      },
      {
       "casa": "DraftKings",
-      "apuesta": "Gana Los Angeles Lakers",
-      "cuota": 2.03,
-      "monto": 94.73,
-      "cobra": 192.31
+      "apuesta": "Gana Carolina Panthers",
+      "cuota": 3.56,
+      "monto": 38.48,
+      "cobra": 136.99
      }
     ],
     "empate": false,
-    "pm": "nba-lal-okc-2026-12-06"
+    "pm": "nfl-car-min-2026-12-06"
+   },
+   {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "Montreal Canadiens vs Ottawa Senators",
+    "hora": "8:00 pm",
+    "suma": 101.13,
+    "invertido": 186.83,
+    "cobro": 184.75,
+    "ganancia": -2.08,
+    "pct": -1.11,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Montreal Canadiens",
+      "cuota": 1.847,
+      "monto": 100.0,
+      "cobra": 184.75
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Senators",
+      "cuota": 2.128,
+      "monto": 86.83,
+      "cobra": 184.75
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-ott-mon-2026-12-06"
+   },
+   {
+    "deporte": "🏈",
+    "liga": "NFL",
+    "partido": "New England Patriots vs Buffalo Bills",
+    "hora": "5:25 pm",
+    "suma": 101.16,
+    "invertido": 128.05,
+    "cobro": 126.58,
+    "ganancia": -1.47,
+    "pct": -1.15,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Bills",
+      "cuota": 1.266,
+      "monto": 100.0,
+      "cobra": 126.58
+     },
+     {
+      "casa": "Kalshi",
+      "apuesta": "Gana New England Patriots",
+      "cuota": 4.512,
+      "monto": 28.05,
+      "cobra": 126.58
+     }
+    ],
+    "empate": false,
+    "pm": "nfl-buf-ne-2026-12-06"
    },
    {
     "deporte": "🏈",
@@ -2433,68 +2510,10 @@
     ],
     "empate": false,
     "pm": "nfl-sf-nyg-2026-12-06"
-   },
-   {
-    "deporte": "🏒",
-    "liga": "NHL",
-    "partido": "Seattle Kraken vs Buffalo Sabres",
-    "hora": "9:00 pm",
-    "suma": 101.41,
-    "invertido": 162.49,
-    "cobro": 160.24,
-    "ganancia": -2.25,
-    "pct": -1.38,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Buffalo Sabres",
-      "cuota": 1.602,
-      "monto": 100.0,
-      "cobra": 160.24
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Kraken",
-      "cuota": 2.564,
-      "monto": 62.49,
-      "cobra": 160.24
-     }
-    ],
-    "empate": false,
-    "pm": "nhl-buf-sea-2026-12-06"
-   },
-   {
-    "deporte": "🏈",
-    "liga": "NFL",
-    "partido": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-    "hora": "2:00 pm",
-    "suma": 101.41,
-    "invertido": 140.85,
-    "cobro": 138.89,
-    "ganancia": -1.96,
-    "pct": -1.39,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Buccaneers",
-      "cuota": 1.389,
-      "monto": 100.0,
-      "cobra": 138.89
-     },
-     {
-      "casa": "Kalshi",
-      "apuesta": "Gana Los Angeles Chargers",
-      "cuota": 3.4,
-      "monto": 40.85,
-      "cobra": 138.89
-     }
-    ],
-    "empate": false,
-    "pm": "nfl-lac-tb-2026-12-06"
    }
   ]
  },
- "aviso": "🔄 Actualización 12:57 pm\n✔ Gana Tomas Martinez · Final 6-2, 5-0\n⏳ Gana Olimpia Milano (en juego)\n➕ Nuevos:\n• 🎾 Gana Enzo Camargo Lima – 95.0 % – 2:10 pm\nHoy van 3 de 3 acertados."
+ "aviso": "🔄 Actualización 1:54 pm\n✔ Gana BC Zalgiris Kaunas · Final (resultado según Polymarket)\n⏳ Gana FC Bayern Munchen (en juego)\n⏳ Gana GNK Dinamo Zagreb (en juego)\n➕ Nuevos:\n• 🎾 Gana Fermin Tenti – 83.5 % – 3:20 pm\nHoy van 4 de 4 acertados."
 }</script>
 
 <script>
