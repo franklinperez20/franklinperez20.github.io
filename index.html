@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-12-06",
  "fecha_texto": "Domingo 6 de diciembre de 2026",
- "actualizado": "2026-12-06 15:01 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-12-06 16:02 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 1000 partidos de 91 ligas de todo el mundo. Hoy hay 15 ganadores de 80 % o más (90 %+: 8; 85 %+: 11), en: ATP, BBL Alemania, Bolivia, CBA China, Croacia, LKL Lituania, Lega Basket, Liga ACB, Liga Francesa, Liga Nacional (ARG), NBA, NFL. El más alto es Lorenzo Gagliardo con 96.6 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 11 de 15: coincide en 80 % o más en 5 (✅): Real Madrid, Club Always Ready, Olimpia Milano, Quimsa, Denver Nuggets.",
  "picks": [
   {
@@ -236,7 +236,9 @@
    "inicio": "2026-12-06T16:00:00-04:00",
    "espn": "",
    "nuestra": 90.0,
-   "nuestra_txt": "20 y 21 partidos"
+   "nuestra_txt": "20 y 21 partidos",
+   "r": "vivo",
+   "marcador": "En juego 0-0"
   },
   {
    "deporte": "🏈",
@@ -333,8 +335,8 @@
    "espn": "",
    "nuestra": 67.3,
    "nuestra_txt": "26 y 15 partidos",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ok",
+   "marcador": "Final (resultado según Polymarket)"
   },
   {
    "deporte": "🏀",
@@ -414,8 +416,8 @@
    "espn": "",
    "nuestra": 61.5,
    "nuestra_txt": "26 y 15 partidos",
-   "r": "vivo",
-   "marcador": "En juego 7-0"
+   "r": "ok",
+   "marcador": "Final 7-0"
   },
   {
    "deporte": "🎾",
@@ -2368,21 +2370,79 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-12-06 15:01",
+  "actualizado": "2026-12-06 16:02",
   "base": 100.0,
-  "revisados": 39,
+  "revisados": 31,
   "oportunidades": [],
   "cercanas": [
+   {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Denver Nuggets vs Sacramento Kings",
+    "hora": "10:00 pm",
+    "suma": 100.74,
+    "invertido": 114.48,
+    "cobro": 113.64,
+    "ganancia": -0.84,
+    "pct": -0.73,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Nuggets",
+      "cuota": 1.136,
+      "monto": 100.0,
+      "cobra": 113.64
+     },
+     {
+      "casa": "Kalshi",
+      "apuesta": "Gana Sacramento Kings",
+      "cuota": 7.85,
+      "monto": 14.48,
+      "cobra": 113.64
+     }
+    ],
+    "empate": false,
+    "pm": "nba-sac-den-2026-12-06"
+   },
+   {
+    "deporte": "🏈",
+    "liga": "NFL",
+    "partido": "New England Patriots vs Buffalo Bills",
+    "hora": "5:25 pm",
+    "suma": 100.88,
+    "invertido": 127.7,
+    "cobro": 126.58,
+    "ganancia": -1.12,
+    "pct": -0.88,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Bills",
+      "cuota": 1.266,
+      "monto": 100.0,
+      "cobra": 126.58
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana New England Patriots",
+      "cuota": 4.57,
+      "monto": 27.7,
+      "cobra": 126.58
+     }
+    ],
+    "empate": false,
+    "pm": "nfl-buf-ne-2026-12-06"
+   },
    {
     "deporte": "🏈",
     "liga": "NFL",
     "partido": "Denver Broncos vs Miami Dolphins",
     "hora": "5:05 pm",
-    "suma": 100.77,
-    "invertido": 109.53,
+    "suma": 101.09,
+    "invertido": 109.88,
     "cobro": 108.7,
-    "ganancia": -0.83,
-    "pct": -0.76,
+    "ganancia": -1.18,
+    "pct": -1.07,
     "patas": [
      {
       "casa": "Polymarket",
@@ -2394,8 +2454,8 @@
      {
       "casa": "DraftKings",
       "apuesta": "Gana Miami Dolphins",
-      "cuota": 11.4,
-      "monto": 9.53,
+      "cuota": 11.0,
+      "monto": 9.88,
       "cobra": 108.7
      }
     ],
@@ -2432,35 +2492,6 @@
     "pm": "nhl-ott-mon-2026-12-06"
    },
    {
-    "deporte": "🏈",
-    "liga": "NFL",
-    "partido": "New England Patriots vs Buffalo Bills",
-    "hora": "5:25 pm",
-    "suma": 101.16,
-    "invertido": 128.05,
-    "cobro": 126.58,
-    "ganancia": -1.47,
-    "pct": -1.15,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Bills",
-      "cuota": 1.266,
-      "monto": 100.0,
-      "cobra": 126.58
-     },
-     {
-      "casa": "Kalshi",
-      "apuesta": "Gana New England Patriots",
-      "cuota": 4.512,
-      "monto": 28.05,
-      "cobra": 126.58
-     }
-    ],
-    "empate": false,
-    "pm": "nfl-buf-ne-2026-12-06"
-   },
-   {
     "deporte": "🏀",
     "liga": "NBA",
     "partido": "Houston Rockets vs Phoenix Suns",
@@ -2488,39 +2519,10 @@
     ],
     "empate": false,
     "pm": "nba-phx-hou-2026-12-06"
-   },
-   {
-    "deporte": "⚽",
-    "liga": "Liga Argentina",
-    "partido": "River Plate vs Independiente",
-    "hora": "6:00 pm",
-    "suma": 101.23,
-    "invertido": 146.22,
-    "cobro": 144.44,
-    "ganancia": -1.78,
-    "pct": -1.22,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana River Plate",
-      "cuota": 1.444,
-      "monto": 100.0,
-      "cobra": 144.44
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "CA River Plate NO gana",
-      "cuota": 3.125,
-      "monto": 46.22,
-      "cobra": 144.44
-     }
-    ],
-    "empate": true,
-    "pm": "arg-riv-ind-2026-12-06"
    }
   ]
  },
- "aviso": "🔄 Actualización 3:01 pm\n⏳ Gana Joao Goncalves (en juego)\n✔ Gana Olimpia Milano · Final (resultado según Polymarket)\n⏳ Gana Paris Basketball (en juego)\n⏳ Gana Joao Victor Couto Loureiro (en juego)\n⏳ Gana Enzo Camargo Lima (en juego)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 5 de 5 acertados."
+ "aviso": "🔄 Actualización 4:02 pm\n⏳ Gana Club Always Ready (en juego)\n✔ Gana FC Bayern Munchen · Final (resultado según Polymarket)\n✔ Gana GNK Dinamo Zagreb · Final 7-0\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 7 de 7 acertados."
 }</script>
 
 <script>
