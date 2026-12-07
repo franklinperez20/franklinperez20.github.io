@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-12-07",
  "fecha_texto": "Lunes 7 de diciembre de 2026",
- "actualizado": "2026-12-07 14:11 (hora de Venezuela) · actualización automática",
+ "actualizado": "2026-12-07 15:42 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 928 partidos de 91 ligas de todo el mundo. Hoy hay 10 ganadores de 80 % o más (90 %+: 3; 85 %+: 4), en: ATP, Bolivia, CBA China, Liga de Israel. El más alto es Beijing Royal Fighters con 96.4 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 4 de 10: coincide en 80 % o más en 1 (✅): Beijing Royal Fighters.",
  "picks": [
   {
@@ -304,7 +304,9 @@
    "inicio": "2026-12-07T14:55:00-04:00",
    "espn": "",
    "nuestra": 44.6,
-   "nuestra_txt": "7 y 21 partidos"
+   "nuestra_txt": "7 y 21 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "⚽",
@@ -335,8 +337,8 @@
    "espn": "",
    "nuestra": 56.5,
    "nuestra_txt": "7 y 22 partidos",
-   "r": "vivo",
-   "marcador": "En juego"
+   "r": "ok",
+   "marcador": "Final (resultado según Polymarket)"
   },
   {
    "deporte": "🏀",
@@ -351,7 +353,9 @@
    "inicio": "2026-12-07T15:00:00-04:00",
    "espn": "",
    "nuestra": 52.3,
-   "nuestra_txt": "9 y 25 partidos"
+   "nuestra_txt": "9 y 25 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   }
  ],
  "historial": [
@@ -2373,11 +2377,40 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-12-07 14:11",
+  "actualizado": "2026-12-07 15:42",
   "base": 100.0,
-  "revisados": 26,
+  "revisados": 18,
   "oportunidades": [],
   "cercanas": [
+   {
+    "deporte": "🏈",
+    "liga": "NFL",
+    "partido": "Seattle Seahawks vs Dallas Cowboys",
+    "hora": "9:15 pm",
+    "suma": 100.21,
+    "invertido": 143.16,
+    "cobro": 142.86,
+    "ganancia": -0.3,
+    "pct": -0.21,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Seahawks",
+      "cuota": 1.429,
+      "monto": 100.0,
+      "cobra": 142.86
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Dallas Cowboys",
+      "cuota": 3.31,
+      "monto": 43.16,
+      "cobra": 142.86
+     }
+    ],
+    "empate": false,
+    "pm": "nfl-dal-sea-2026-12-08"
+   },
    {
     "deporte": "🏒",
     "liga": "NHL",
@@ -2408,124 +2441,95 @@
     "pm": "nhl-cbj-tb-2026-12-07"
    },
    {
-    "deporte": "🏈",
-    "liga": "NFL",
-    "partido": "Seattle Seahawks vs Dallas Cowboys",
-    "hora": "9:15 pm",
-    "suma": 100.58,
-    "invertido": 143.69,
-    "cobro": 142.86,
-    "ganancia": -0.83,
-    "pct": -0.58,
-    "patas": [
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Seahawks",
-      "cuota": 1.429,
-      "monto": 100.0,
-      "cobra": 142.86
-     },
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Dallas Cowboys",
-      "cuota": 3.27,
-      "monto": 43.69,
-      "cobra": 142.86
-     }
-    ],
-    "empate": false,
-    "pm": "nfl-dal-sea-2026-12-08"
-   },
-   {
     "deporte": "🏀",
     "liga": "NBA",
-    "partido": "Toronto Raptors vs Charlotte Hornets",
-    "hora": "8:30 pm",
-    "suma": 101.33,
-    "invertido": 144.08,
-    "cobro": 142.19,
-    "ganancia": -1.89,
-    "pct": -1.31,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Toronto Raptors",
-      "cuota": 1.422,
-      "monto": 100.0,
-      "cobra": 142.19
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Gana Hornets",
-      "cuota": 3.226,
-      "monto": 44.08,
-      "cobra": 142.19
-     }
-    ],
-    "empate": false,
-    "pm": "nba-cha-tor-2026-12-07"
-   },
-   {
-    "deporte": "⚽",
-    "liga": "Escocia",
-    "partido": "Hibernian vs Rangers",
-    "hora": "4:00 pm",
-    "suma": 101.64,
-    "invertido": 159.71,
-    "cobro": 157.14,
-    "ganancia": -2.57,
-    "pct": -1.61,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Rangers",
-      "cuota": 1.571,
-      "monto": 100.0,
-      "cobra": 157.14
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Rangers FC NO gana",
-      "cuota": 2.632,
-      "monto": 59.71,
-      "cobra": 157.14
-     }
-    ],
-    "empate": true,
-    "pm": "scop-hib-ran-2026-12-07"
-   },
-   {
-    "deporte": "🏀",
-    "liga": "NBA",
-    "partido": "New Orleans Pelicans vs Golden State Warriors",
+    "partido": "Chicago Bulls vs Brooklyn Nets",
     "hora": "9:00 pm",
-    "suma": 101.71,
-    "invertido": 170.35,
-    "cobro": 167.49,
-    "ganancia": -2.86,
-    "pct": -1.68,
+    "suma": 101.72,
+    "invertido": 173.23,
+    "cobro": 170.31,
+    "ganancia": -2.92,
+    "pct": -1.69,
     "patas": [
      {
       "casa": "Kalshi",
-      "apuesta": "Gana Golden State Warriors",
-      "cuota": 1.675,
+      "apuesta": "Gana Chicago Bulls",
+      "cuota": 1.703,
       "monto": 100.0,
-      "cobra": 167.49
+      "cobra": 170.31
      },
      {
       "casa": "Polymarket",
-      "apuesta": "Gana Pelicans",
-      "cuota": 2.381,
-      "monto": 70.35,
-      "cobra": 167.49
+      "apuesta": "Gana Nets",
+      "cuota": 2.326,
+      "monto": 73.23,
+      "cobra": 170.31
      }
     ],
     "empate": false,
-    "pm": "nba-gsw-nop-2026-12-07"
+    "pm": "nba-bkn-chi-2026-12-07"
+   },
+   {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "New York Rangers vs New Jersey Devils",
+    "hora": "8:00 pm",
+    "suma": 101.72,
+    "invertido": 173.23,
+    "cobro": 170.31,
+    "ganancia": -2.92,
+    "pct": -1.69,
+    "patas": [
+     {
+      "casa": "Kalshi",
+      "apuesta": "Gana New Jersey Devils",
+      "cuota": 1.703,
+      "monto": 100.0,
+      "cobra": 170.31
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Rangers",
+      "cuota": 2.326,
+      "monto": 73.23,
+      "cobra": 170.31
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-nj-nyr-2026-12-07"
+   },
+   {
+    "deporte": "⚽",
+    "liga": "Liga Portugal",
+    "partido": "Alverca vs Moreirense",
+    "hora": "4:15 pm",
+    "suma": 102.0,
+    "invertido": 204.0,
+    "cobro": 200.0,
+    "ganancia": -4.0,
+    "pct": -1.96,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Alverca",
+      "cuota": 2.0,
+      "monto": 100.0,
+      "cobra": 200.0
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "FC Alverca NO gana",
+      "cuota": 1.923,
+      "monto": 104.0,
+      "cobra": 200.0
+     }
+    ],
+    "empate": true,
+    "pm": "por-alv-mor-2026-12-07"
    }
   ]
  },
- "aviso": "🔄 Actualización 2:11 pm\n✔ Gana Joao Goncalves · Final (resultado según Polymarket)\n⏳ Gana Fermin Tenti (en juego)\n✔ Gana Joao Victor Couto Loureiro · Final 6-2, 6-1\n⏳ Gana Hapoel Tel-Aviv (en juego)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 3 de 3 acertados."
+ "aviso": "🔄 Actualización 3:42 pm\n⏳ Gana Maccabi Tel-Aviv (en juego)\n✔ Gana Hapoel Tel-Aviv · Final (resultado según Polymarket)\n⏳ Gana Virtus Bologna (en juego)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 4 de 4 acertados."
 }</script>
 
 <script>
