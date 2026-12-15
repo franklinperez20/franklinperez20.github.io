@@ -171,7 +171,7 @@
 <script id="data" type="application/json">{
  "fecha": "2026-12-15",
  "fecha_texto": "Martes 15 de diciembre de 2026",
- "actualizado": "2026-12-15 07:59 (hora de Venezuela) · robot automático",
+ "actualizado": "2026-12-15 15:29 (hora de Venezuela) · actualización automática",
  "resumen": "Solo apuestas a ganador que están en Polymarket. Revisé 860 partidos de 68 ligas de todo el mundo. Hoy hay 3 ganadores de 80 % o más (90 %+: 1; 85 %+: 3), en: EuroCup, EuroLeague, NBB Brasil. El más alto es Napoli Basket con 94.2 %. Nuestro modelo propio (solo resultados reales, sin cuotas) calculó 4 de 5: coincide en 80 % o más en 2 (✅): Napoli Basket, Real Madrid.",
  "picks": [
   {
@@ -187,7 +187,9 @@
    "inicio": "2026-12-15T15:00:00-04:00",
    "espn": "",
    "nuestra": 85.8,
-   "nuestra_txt": "20 y 20 partidos"
+   "nuestra_txt": "20 y 20 partidos",
+   "r": "vivo",
+   "marcador": "En juego"
   },
   {
    "deporte": "🏀",
@@ -247,7 +249,9 @@
    "inicio": "2026-12-15T12:30:00-04:00",
    "espn": "",
    "nuestra": null,
-   "nuestra_txt": "partido no encontrado en LiveScore"
+   "nuestra_txt": "partido no encontrado en LiveScore",
+   "r": "ok",
+   "marcador": "Final (resultado según Polymarket)"
   }
  ],
  "historial": [
@@ -2334,158 +2338,159 @@
  ],
  "fuentes": "Polymarket (obligatorio: solo entran partidos que están en Polymarket), cuotas DraftKings vía ESPN sin el margen de la casa, y Kalshi en NBA/NHL/NFL/MLB. La probabilidad es el promedio de las fuentes; si no coinciden por más de 12 puntos, se usa la más baja. Aparte, NUESTRO modelo calcula su propia probabilidad solo con resultados reales de LiveScore (sin cuotas) y lesionados de ESPN en NBA/NFL/NHL/MLB.",
  "arbitraje": {
-  "actualizado": "2026-12-15 07:59",
+  "actualizado": "2026-12-15 15:29",
   "base": 100.0,
-  "revisados": 53,
+  "revisados": 25,
   "oportunidades": [],
   "cercanas": [
    {
     "deporte": "🏒",
     "liga": "NHL",
-    "partido": "Dallas Stars vs Washington Capitals",
-    "hora": "10:30 pm",
-    "suma": 100.95,
-    "invertido": 183.71,
-    "cobro": 181.97,
-    "ganancia": -1.74,
-    "pct": -0.95,
+    "partido": "Minnesota Wild vs Toronto Maple Leafs",
+    "hora": "9:00 pm",
+    "suma": 100.46,
+    "invertido": 162.03,
+    "cobro": 161.29,
+    "ganancia": -0.74,
+    "pct": -0.46,
     "patas": [
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana Dallas Stars",
-      "cuota": 1.82,
+      "casa": "Polymarket",
+      "apuesta": "Gana Wild",
+      "cuota": 1.613,
       "monto": 100.0,
-      "cobra": 181.97
+      "cobra": 161.29
      },
      {
-      "casa": "Polymarket",
-      "apuesta": "Gana Capitals",
-      "cuota": 2.174,
-      "monto": 83.71,
-      "cobra": 181.97
+      "casa": "DraftKings",
+      "apuesta": "Gana Toronto Maple Leafs",
+      "cuota": 2.6,
+      "monto": 62.03,
+      "cobra": 161.29
      }
     ],
     "empate": false,
-    "pm": "nhl-wsh-dal-2026-12-15"
+    "pm": "nhl-tor-min-2026-12-15"
+   },
+   {
+    "deporte": "🏀",
+    "liga": "NBA",
+    "partido": "Cleveland Cavaliers vs San Antonio Spurs",
+    "hora": "9:00 pm",
+    "suma": 100.74,
+    "invertido": 148.71,
+    "cobro": 147.62,
+    "ganancia": -1.09,
+    "pct": -0.73,
+    "patas": [
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana San Antonio Spurs",
+      "cuota": 1.476,
+      "monto": 100.0,
+      "cobra": 147.62
+     },
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Cavaliers",
+      "cuota": 3.03,
+      "monto": 48.71,
+      "cobra": 147.62
+     }
+    ],
+    "empate": false,
+    "pm": "nba-sas-cle-2026-12-15"
    },
    {
     "deporte": "🏒",
     "liga": "NHL",
-    "partido": "Boston Bruins vs Florida Panthers",
-    "hora": "8:00 pm",
-    "suma": 101.22,
-    "invertido": 197.62,
-    "cobro": 195.24,
-    "ganancia": -2.38,
-    "pct": -1.2,
+    "partido": "St. Louis Blues vs Winnipeg Jets",
+    "hora": "9:00 pm",
+    "suma": 100.75,
+    "invertido": 197.54,
+    "cobro": 196.08,
+    "ganancia": -1.46,
+    "pct": -0.74,
     "patas": [
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana Florida Panthers",
-      "cuota": 1.952,
+      "casa": "Polymarket",
+      "apuesta": "Gana Blues",
+      "cuota": 1.961,
       "monto": 100.0,
-      "cobra": 195.24
+      "cobra": 196.08
      },
      {
-      "casa": "Polymarket",
-      "apuesta": "Gana Bruins",
-      "cuota": 2.0,
-      "monto": 97.62,
-      "cobra": 195.24
+      "casa": "Kalshi",
+      "apuesta": "Gana Winnipeg Jets",
+      "cuota": 2.01,
+      "monto": 97.54,
+      "cobra": 196.08
      }
     ],
     "empate": false,
-    "pm": "nhl-fla-bos-2026-12-15"
+    "pm": "nhl-wpg-stl-2026-12-15"
+   },
+   {
+    "deporte": "🏒",
+    "liga": "NHL",
+    "partido": "Buffalo Sabres vs Calgary Flames",
+    "hora": "8:00 pm",
+    "suma": 101.48,
+    "invertido": 174.96,
+    "cobro": 172.41,
+    "ganancia": -2.55,
+    "pct": -1.46,
+    "patas": [
+     {
+      "casa": "Polymarket",
+      "apuesta": "Gana Sabres",
+      "cuota": 1.724,
+      "monto": 100.0,
+      "cobra": 172.41
+     },
+     {
+      "casa": "DraftKings",
+      "apuesta": "Gana Calgary Flames",
+      "cuota": 2.3,
+      "monto": 74.96,
+      "cobra": 172.41
+     }
+    ],
+    "empate": false,
+    "pm": "nhl-cal-buf-2026-12-15"
    },
    {
     "deporte": "🏒",
     "liga": "NHL",
     "partido": "New Jersey Devils vs New York Rangers",
     "hora": "8:00 pm",
-    "suma": 101.23,
-    "invertido": 146.22,
-    "cobro": 144.44,
-    "ganancia": -1.78,
-    "pct": -1.22,
+    "suma": 101.5,
+    "invertido": 147.1,
+    "cobro": 144.93,
+    "ganancia": -2.17,
+    "pct": -1.48,
     "patas": [
      {
-      "casa": "DraftKings",
-      "apuesta": "Gana New Jersey Devils",
-      "cuota": 1.444,
+      "casa": "Polymarket",
+      "apuesta": "Gana Devils",
+      "cuota": 1.449,
       "monto": 100.0,
-      "cobra": 144.44
+      "cobra": 144.93
      },
      {
-      "casa": "Polymarket",
-      "apuesta": "Gana Rangers",
-      "cuota": 3.125,
-      "monto": 46.22,
-      "cobra": 144.44
+      "casa": "Kalshi",
+      "apuesta": "Gana New York Rangers",
+      "cuota": 3.077,
+      "monto": 47.1,
+      "cobra": 144.93
      }
     ],
     "empate": false,
     "pm": "nhl-nyr-nj-2026-12-15"
-   },
-   {
-    "deporte": "⚽",
-    "liga": "Coppa Italia",
-    "partido": "Bologna vs Palermo",
-    "hora": "4:00 pm",
-    "suma": 101.26,
-    "invertido": 162.64,
-    "cobro": 160.61,
-    "ganancia": -2.03,
-    "pct": -1.25,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Bologna",
-      "cuota": 1.606,
-      "monto": 100.0,
-      "cobra": 160.61
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Bologna FC 1909 NO gana",
-      "cuota": 2.564,
-      "monto": 62.64,
-      "cobra": 160.61
-     }
-    ],
-    "empate": true,
-    "pm": "itc-bol-pal-2026-12-15"
-   },
-   {
-    "deporte": "⚽",
-    "liga": "Copa del Rey",
-    "partido": "Zamora CF vs Real Betis",
-    "hora": "2:00 pm",
-    "suma": 101.43,
-    "invertido": 142.0,
-    "cobro": 140.0,
-    "ganancia": -2.0,
-    "pct": -1.41,
-    "patas": [
-     {
-      "casa": "DraftKings",
-      "apuesta": "Gana Real Betis",
-      "cuota": 1.4,
-      "monto": 100.0,
-      "cobra": 140.0
-     },
-     {
-      "casa": "Polymarket",
-      "apuesta": "Real Betis Balompié NO gana",
-      "cuota": 3.333,
-      "monto": 42.0,
-      "cobra": 140.0
-     }
-    ],
-    "empate": true,
-    "pm": "cdr-zam-bet-2026-12-15"
    }
   ]
- }
+ },
+ "aviso": "🔄 Actualización 3:29 pm\n⏳ Gana Napoli Basket (en juego)\n✔ Gana Torpedo · Final (resultado según Polymarket)\n➕ Nuevos: no quedan ganadores de 80 % para hoy\nHoy van 1 de 1 acertados."
 }</script>
 
 <script>
